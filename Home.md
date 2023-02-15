@@ -17,12 +17,14 @@ First i'm going to do some searching on the internet for what I might use to cou
 ## What will I use to count steps using Iphone only?
 After I did some searching on Google I found that the Core Motion framework from Apple gives me access to things like accelerometer, gyroscope but most importantly it will give me access to the pedometer. This will only work on Iphones so if I have time I will try to make one that syncs with an Apple watch.
 
-https://developer.apple.com/documentation/coremotion
+### Source(s):
+* https://developer.apple.com/documentation/coremotion
 
 ## What will I use to count steps using Iphone and Apple watch?
 After some more searching I found that I can use HealthKit to sync steps between watch and Iphone so I will try and use that later on.
 
-https://developer.apple.com/documentation/healthkit
+### Source(s):
+* https://developer.apple.com/documentation/healthkit
 
 # Research
 
@@ -41,6 +43,12 @@ private let pedometer: CMPedometer = CMPedometer()
 
 Now we need to make sure that the pedometer is actually running and we can access its data. First we need to add the permissions. First navigate to project settings -> info and add the "Privacy - Motion Usage Detection" key for the value use something like "This app requires to access motion data".
 <img width="871" alt="Screenshot 2023-02-14 at 11 07 46 2" src="https://user-images.githubusercontent.com/43666923/218704626-c12bf68d-6248-41ad-b894-14f500f6225d.png">
+
+After this we will create a @state variable that gets updated when the data gets set again so it create a "live" view.
+
+```swift
+    @State private var steps: Int?
+```
 
 After this we will need a function to actually check if the pedometer is available that it will return true or false when available or not. We do this by adding the following code.
 
@@ -73,6 +81,12 @@ And in the function we will get the steps of the last X days
         }
     }
 ```
+
+So what does this code do? First it checks the availability of the pedometer on the users phone. After that it makes a date of the current date and subtract 7 days from it. After that it query's the pedometer object to retrieve data from the past seven day. It checks if it actually receives and that it has no errors else it will not set the steps variable.
+
+### Source(s):
+* https://developer.apple.com/documentation/coremotion/cmpedometer
+* https://www.youtube.com/watch?v=vDTUuaGbvt8
 
 
 ## Criteria
