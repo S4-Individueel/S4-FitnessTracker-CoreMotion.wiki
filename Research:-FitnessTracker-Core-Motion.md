@@ -1,9 +1,9 @@
-# Welcome to the S4-FitnessTracker documentation!
+# Welcome to the S4-FitnessTracker-CoreMotion research!
 
 ## Why am I working on this project?
 For more school education I choose as specialisation the "Smart mobile" route. We need to make this semester one individual project per 4 weeks so one Android, one IOS and one PWA / hybrid app. To determine a project case when spun a wheel with numbers on it and the number was a project we needed to make.
 
-## What is the project i will be working on in this repo?
+## What is the project I will be working on in this repo?
 I'am going to create a IOS app that keeps track of the following:
 * Step counter: total steps the user has made since the last reboot of the device
 * Total steps taken this morning
@@ -19,12 +19,6 @@ After I did some searching on Google I found that the Core Motion framework from
 
 ### Source(s):
 * https://developer.apple.com/documentation/coremotion
-
-## What will I use to count steps using Iphone and Apple watch?
-After some more searching I found that I can use HealthKit to sync steps between watch and Iphone so I will try and use that later on.
-
-### Source(s):
-* https://developer.apple.com/documentation/healthkit
 
 # Research
 
@@ -95,9 +89,6 @@ After having added this code you can configure it to your liking by changing the
 ## Criteria
 * Needs to support latest version of IOS (16)
 * Needs to be able to count steps in background
-* Needs to be able to get steps from 00.00.00 till 12.00.00
-* Needs to be able to get steps from 00.00.00 till 23.59.59
-* Needs to be able to get steps from device boot time till now
 
 ## Result
 After creating some function that query the pedometer data from different times, I added the data to a simple list view to make it a little bit nicer. The result of this is as following. 
@@ -107,7 +98,8 @@ After creating some function that query the pedometer data from different times,
 In this result I also made it so that the list is refreshable so you can drag from the top to get new data from the pedometer.
 
 ## Conclusion
+In conclusion, I set out to develop an iOS app that tracks the step count of a user. I found that the Core Motion framework from Apple provides access to the pedometer, which can be used to count steps on iPhones. I provided a detailed guide on how to use Core Motion to count steps. Ultimately, I was able to create an app that displays step count data in a list view.
 
 ## Advice
-
+My advice would be to use the Core Motion package when the requirements are to only count the steps of the users iOS phone. When this is the case Core Motion is a fantastic framework to use. It is easy to setup and comes with a lot of functionality out of the box. When the requirement is to not only use the pedometer of a phone but also the one of a watch than I would suggest looking into apple's HealthKit framework.
 
