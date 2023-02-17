@@ -22,6 +22,13 @@ After I did some searching on Google I found that the Core Motion framework from
 
 # Research
 
+## What is Core Motion
+Core Motion is a framework created by apple to access some hardware of the phone. This framework has the following functionallity: Process accelerometer, gyroscope, pedometer, and environment-related events.
+
+### Source(s):
+* https://developer.apple.com/documentation/coremotion
+* https://maximbilan.medium.com/how-to-use-core-motion-in-ios-using-swift-1287f7422473
+
 ## How can I use Core Motion to count steps on an IOS device
 When I look at the official documentation of Core Motion under the tab "pedometer" I see three sections: one for checking of the pedometer is available to use, one for getting live data of the pedometer and one for getting historical data of the pedometer. First we will need to import the Core Motion library:
 
