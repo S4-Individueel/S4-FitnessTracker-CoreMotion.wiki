@@ -89,6 +89,7 @@ After having added this code you can configure it to your liking by changing the
 ### Source(s):
 * https://developer.apple.com/documentation/coremotion/cmpedometer
 * https://www.youtube.com/watch?v=vDTUuaGbvt8
+* https://medium.com/geekculture/simple-pedometer-in-swift-482099cf7bbd
 
 
 ## Criteria
