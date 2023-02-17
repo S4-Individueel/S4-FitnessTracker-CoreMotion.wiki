@@ -84,6 +84,8 @@ And in the function we will get the steps of the last X days
 
 So what does this code do? First it checks the availability of the pedometer on the users phone. After that it makes a date of the current date and subtract 7 days from it. After that it query's the pedometer object to retrieve data from the past seven day. It checks if it actually receives and that it has no errors else it will not set the steps variable.
 
+After having added this code you can configure it to your liking by changing the from: and to: of the queryPedometerData.
+
 ### Source(s):
 * https://developer.apple.com/documentation/coremotion/cmpedometer
 * https://www.youtube.com/watch?v=vDTUuaGbvt8
@@ -92,8 +94,16 @@ So what does this code do? First it checks the availability of the pedometer on 
 ## Criteria
 * Needs to support latest version of IOS (16)
 * Needs to be able to count steps in background
+* Needs to be able to get steps from 00.00.00 till 12.00.00
+* Needs to be able to get steps from 00.00.00 till 23.59.59
+* Needs to be able to get steps from device boot time till now
 
 ## Result
+After creating some function that query the pedometer data from different times, I added the data to a simple list view to make it a little bit nicer. The result of this is as following. 
+
+<img src="https://user-images.githubusercontent.com/43666923/219607122-ca2e1792-784d-47a8-9fef-dcea703e0a4d.jpeg" width="200" height="400">
+
+In this result I also made it so that the list is refreshable so you can drag from the top to get new data from the pedometer.
 
 ## Conclusion
 
